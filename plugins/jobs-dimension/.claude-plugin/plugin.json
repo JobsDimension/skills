@@ -1,0 +1,12 @@
+{
+  "name": "jobs-dimension",
+  "description": "Treść CV po polsku i po angielsku pod pola i limity kreatora CVtomat (jobsdimension.pl).",
+  "author": {
+    "name": "JobsDimension",
+    "url": "https://jobsdimension.pl"
+  },
+  "homepage": "https://jobsdimension.pl/cvtomat/",
+  "repository": "https://github.com/JobsDimension/skills",
+  "license": "MIT",
+  "keywords": ["cv", "resume", "cvtomat", "praca"]
+}

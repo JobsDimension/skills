@@ -1,0 +1,15 @@
+{
+  "name": "jobsdimension",
+  "description": "Skille JobsDimension (jobsdimension.pl) dla asystentów AI.",
+  "owner": {
+    "name": "JobsDimension",
+    "url": "https://jobsdimension.pl"
+  },
+  "plugins": [
+    {
+      "name": "jobs-dimension",
+      "source": "./plugins/jobs-dimension",
+      "description": "Treść CV po polsku i po angielsku pod pola i limity kreatora CVtomat."
+    }
+  ]
+}
