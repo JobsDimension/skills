@@ -40,14 +40,14 @@ Otwórz nową sesję Codexa. Skill włącza się sam, gdy prosisz o CV.
 ### Claude (claude.ai i aplikacja)
 
 1. Pobierz `cvtomat-cv-writer.zip` z zakładki [Releases](https://github.com/JobsDimension/skills/releases). Nie rozpakowuj go.
-2. Otwórz [claude.ai/plugins](https://claude.ai/plugins), wybierz Dodaj (Add) i wgraj plik. Jeśli w menu masz jeszcze Dostosuj (Customize), wejdź tam w Skills i wybierz „+”.
+2. Otwórz [claude.ai/plugins](https://claude.ai/plugins), wybierz Add → Upload plugin i wgraj plik. Jeśli w menu masz jeszcze Dostosuj (Customize), wejdź tam w Skills i wybierz „+”.
 
 Wymaga włączonego wykonywania kodu i tworzenia plików w ustawieniach Claude.
 
 ### Microsoft Copilot
 
 1. Pobierz `cvtomat-cv-writer-copilot.zip` z zakładki [Releases](https://github.com/JobsDimension/skills/releases). Nie rozpakowuj go.
-2. W Copilocie otwórz Agenci → Więcej agentów → Dodaj i prześlij plik jako umiejętność. W części wersji ta opcja jest w Plugins → Add → Upload.
+2. W Copilocie kliknij prawym przyciskiem Agenci i otwórz Więcej agentów. Potem wybierz Dodaj i prześlij plik jako umiejętność. W części wersji ta opcja jest w Plugins → Add → Upload.
 
 Według Microsoftu skille wymagają wersji Premium. Są dwa pliki, bo Claude oczekuje w archiwum folderu ze skillem, a Copilot pliku `SKILL.md` bez folderu. Treść jest ta sama.
 
