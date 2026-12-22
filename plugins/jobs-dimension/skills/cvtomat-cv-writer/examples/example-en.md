@@ -1,12 +1,12 @@
 # Example EN — CV from scratch (Język CV: angielski)
 
-The data in this example is made up. The CVtomat form labels are in Polish, so section and field names below are exactly as in the builder; the content is in English.
+The data in this example is made up. The CV builder form labels are in Polish, so section and field names below are exactly as in the builder; the content is in English.
 
 ## User input
 
 > I need an English CV for junior data analyst roles. I work since Sept 2023 at a logistics company, LogiTrans in Wrocław, as a reporting specialist. I build Power BI dashboards for warehouses, write SQL queries, I automated a weekly report in Python that took 4 hours manually. Before that internship at a bank 2023 (3 months, data cleaning in Excel). Master's in econometrics, Wrocław University of Economics, 2021–2023. Google Data Analytics certificate 2023. English C1, Polish native.
 
-## Output — content for CVtomat
+## Output — content for the CV builder
 
 ## Profil zawodowy
 
@@ -141,4 +141,4 @@ Set „Język CV” to English so section headings in the PDF are in English. Fi
 
 Data check: nothing found that should be removed.
 
-— Prepared with the cvtomat-cv-writer skill, version 2026-12-19 (CVtomat fields and limits as of that date).
+— Prepared with the cvtomat-cv-writer skill, version 2026-12-22 (CV builder fields and limits as of that date).

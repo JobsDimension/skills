@@ -34,7 +34,7 @@ W obecnym CV widać 5 z 7 wymagań. Zanim napiszę treść, odpowiedz na 5 pyta�
 
 > 1. Co miesiąc robię raport kosztów wynagrodzeń w tabelach przestawnych. 2. Dziewięciu, w 2023. 3. Zapisy, rezygnacje i wpłaty. 4. 80 osób, firma produkcyjna. 5. Mebel-Pol od lipca 2019 do lutego 2021. Studia od października 2016, kiedy dokładnie skończyłam, nie pamiętam.
 
-## Wynik — treść do CVtomatu
+## Wynik — treść do kreatora CV
 
 ## Profil zawodowy
 
@@ -143,4 +143,4 @@ W nowym CV widać 6 z 7 wymagań. Nadal brakuje doświadczenia w firmie na ok. 4
 
 Kontrola danych: pominięto numer PESEL, dokładny adres i informację o dzieciach.
 
-— Przygotowano skillem cvtomat-cv-writer, wersja 2026-12-19 (pola i limity CVtomatu z tej daty).
+— Przygotowano skillem cvtomat-cv-writer, wersja 2026-12-22 (pola i limity kreatora CV z tej daty).

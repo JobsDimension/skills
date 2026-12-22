@@ -1,8 +1,8 @@
-# Pola i limity CVtomatu
+# Pola i limity kreatora CV
 
-Nazwy sekcji i pól są dokładnie takie jak w kreatorze CVtomat na jobsdimension.pl, w kolejności na ekranie. Limity to maksymalna liczba znaków (ze spacjami i znakami nowej linii), chyba że napisano inaczej.
+Nazwy sekcji i pól są dokładnie takie jak w kreatorze CV na jobsdimension.pl, w kolejności na ekranie. Limity to maksymalna liczba znaków (ze spacjami i znakami nowej linii), chyba że napisano inaczej.
 
-<!-- Tabele sprawdza test PublicCvSkillLimitsTests w apps/careers/tests.py: wiersze „| Etykieta pola | liczba |” muszą odpowiadać etykietom i limitom formularzy CVtomatu. -->
+<!-- Tabele sprawdza test PublicCvSkillLimitsTests w apps/careers/tests.py: wiersze „| Etykieta pola | liczba |” muszą odpowiadać etykietom i limitom formularzy kreatora CV. -->
 
 ## Dane podstawowe
 

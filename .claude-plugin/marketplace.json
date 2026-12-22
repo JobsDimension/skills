@@ -9,7 +9,7 @@
     {
       "name": "jobs-dimension",
       "source": "./plugins/jobs-dimension",
-      "description": "Treść CV po polsku i po angielsku pod pola i limity kreatora CVtomat."
+      "description": "Treść CV po polsku i po angielsku pod pola i limity kreatora CV JobsDimension."
     }
   ]
 }

@@ -4,9 +4,9 @@ Skille dla asystentów AI od [JobsDimension](https://jobsdimension.pl). Skill to
 
 | Skill | Co robi |
 | --- | --- |
-| [`cvtomat-cv-writer`](plugins/jobs-dimension/skills/cvtomat-cv-writer/SKILL.md) | Pisze, skraca, tłumaczy i ocenia treść CV po polsku i po angielsku dokładnie pod pola i limity znaków kreatora [CVtomat](https://jobsdimension.pl/cvtomat/). Dopasowuje CV do ogłoszenia o pracę: sprawdza, które wymagania w nim widać, i dopytuje o pozostałe. Ostrzega, gdy w treści są dane, których nie warto podawać, np. PESEL. |
+| [`cvtomat-cv-writer`](plugins/jobs-dimension/skills/cvtomat-cv-writer/SKILL.md) | Pisze, skraca, tłumaczy i ocenia treść CV po polsku i po angielsku dokładnie pod pola i limity znaków [kreatora CV JobsDimension](https://jobsdimension.pl/cvtomat/). Dopasowuje CV do ogłoszenia o pracę: sprawdza, które wymagania w nim widać, i dopytuje o pozostałe. Ostrzega, gdy w treści są dane, których nie warto podawać, np. PESEL. |
 
-Gotową treść uzupełniasz w CVtomacie pole po polu, wybierasz szablon i pobierasz PDF bez opłat.
+Gotową treść uzupełniasz w kreatorze CV pole po polu, wybierasz szablon i pobierasz PDF bez opłat.
 
 ## Instalacja
 
